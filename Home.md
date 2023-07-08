@@ -94,7 +94,7 @@ It can be referred to as an extension of text search to include similarities and
 
 # Discussion
 ## LLMs and search
-* LLMs can be used for both instant search and context input for LLMs, they offer eased integrations e.g. with ML frameworks such as OpenAI and HuggingFace.
+* Transformers can be used for both instant search and context input for LLMs, they offer eased integrations e.g. with ML frameworks such as OpenAI and HuggingFace.
 * LLMs can support a Generative Search which pipes search results through LLM models
 * LLMs contain all the data within its internal parameters and does not know where the data is coming from, therefore not appropriate for search, rather for providing answers (falling from the sky).
 * A Semantic search engine has the task to connect a user query with a known reference that the user can open for further consultation.
