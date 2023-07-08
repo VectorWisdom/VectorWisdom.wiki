@@ -47,17 +47,8 @@ tool for running llm server
 ## comparisions
 - https://www.meilisearch.com/docs/learn/what_is_meilisearch/comparison_to_alternatives#comparison-table 
 
-# Vector Databases
-- Milvus https://milvus.io/
-- Weaviate https://weaviate.io/developers/weaviate
-- Pinecone https://docs.pinecone.io/docs/overview
 
-## open source popularity
-- Milvus 18k https://github.com/milvus-io/milvus
-- Weaviate 5k https://github.com/weaviate/weaviate
-- faiss (facebook) 21k https://github.com/facebookresearch/faiss
-
-## vectorization
+# Embeddings
 - Images to vectors 
    - CNN models : VGG, ResNet, Inception
    - OpenCV : SIFT, SURF, ORB
@@ -69,6 +60,16 @@ tool for running llm server
 - Text
    - Word Embeddings : Word2Vec, GloVe, FastText
    - BERT
+
+# Vector Databases
+- Milvus https://milvus.io/
+- Weaviate https://weaviate.io/developers/weaviate
+- Pinecone https://docs.pinecone.io/docs/overview
+
+## open source popularity
+- Milvus 18k https://github.com/milvus-io/milvus
+- Weaviate 5k https://github.com/weaviate/weaviate
+- faiss (facebook) 21k https://github.com/facebookresearch/faiss
 
 references
 - https://dev.to/josethz00/vector-databases-5df1
