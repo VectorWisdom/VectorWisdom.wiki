@@ -1,28 +1,18 @@
-Welcome to the VectorMind wiki!
-# Introduction
-- `Semantic search` can be referred to as the extension to include similarities and meanings in the search match  as opposed to `Full text search` which only finds a characters match.
-- Semantic search uses word tokens for fuzzy and synonyms search which make it use the same infrastructure as LLMs for words tokens management using vectors databases or engines
-- Preference of Semantic search over LLM chat query is a matter of result representation and use case.
-- Vector databases are the required underlying framework for both instant search and LLMs, they offer eased integrations e.g. with OpenAI, HuggingFace,...
-- Vector databases support a so called Generative Search which pipes search results through LLM models
+# Intorduction
+* A Large Language Model (LLM) contains all the data within its internal parameters and does not know where the data is coming from, therefore not appropriate for search, rather for providing answers (falling from the sky).
+* A Semantic search engine has the task to connect a user query with a known reference that the user can open for further consultation.
 
+Preference of semantic search over an LLM prompt is a matter of result representation and use case.
 
-# Instant Search
--  Meilisearch https://www.meilisearch.com/docs/learn/what_is_meilisearch/overview
-- Typesense https://typesense.org/docs/
-- Solr https://solr.apache.org/features.html
-- Algoia https://www.algolia.com/doc/
-- Elastic Search https://www.elastic.co/subscriptions
+**Semantic search**
+- can be referred to as an extension of text search to include similarities and meanings in the search match as opposed to `Full text search` which only finds an exact characters match.
+- Semantic search can covert word tokens to Embeddings for fuzzy and synonyms search which make it use the same principle as LLMs
 
-## open source popularity
-- meilisearch 36k https://github.com/meilisearch/meilisearch
-- typesense 13k https://github.com/typesense/typesense
-- solr 700 https://github.com/apache/solr
+**Vector databases**
+- can be used for both instant search and context input for LLMs, they offer eased integrations e.g. with ML frameworks such as OpenAI and HuggingFace.
+- can support a Generative Search which pipes search results through LLM models
 
-## comparisions
-- https://www.meilisearch.com/docs/learn/what_is_meilisearch/comparison_to_alternatives#comparison-table 
-
-# LLM and ML engines
+# Large Language Models
 - Langchain https://docs.langchain.com/docs/
 - Hugging face https://huggingface.co/
 - https://openai.com/product
@@ -41,6 +31,21 @@ Machine Learning Models framework for building, training and deployment
 
 tool for running llm server
 - https://github.com/cocktailpeanut/dalai
+
+# Semantic Search
+-  Meilisearch https://www.meilisearch.com/docs/learn/what_is_meilisearch/overview
+- Typesense https://typesense.org/docs/
+- Solr https://solr.apache.org/features.html
+- Algoia https://www.algolia.com/doc/
+- Elastic Search https://www.elastic.co/subscriptions
+
+## open source popularity
+- meilisearch 36k https://github.com/meilisearch/meilisearch
+- typesense 13k https://github.com/typesense/typesense
+- solr 700 https://github.com/apache/solr
+
+## comparisions
+- https://www.meilisearch.com/docs/learn/what_is_meilisearch/comparison_to_alternatives#comparison-table 
 
 # Vector Databases
 - Milvus https://milvus.io/
