@@ -72,23 +72,23 @@ Transformer is the trained model that can generate Embeddings
 # Vector Databases
 - Milvus
    - homepage https://milvus.io/
-   - Milvus (18k) https://github.com/milvus-io/milvus
+   - Milvus (21k) https://github.com/milvus-io/milvus
 - Weaviate
    - gomepage https://weaviate.io/developers/weaviate
-   - github (5k) https://github.com/weaviate/weaviate
+   - github (6k) https://github.com/weaviate/weaviate
 - Pinecone https://docs.pinecone.io/docs/overview
-- faiss - facebook (21k) https://github.com/facebookresearch/faiss
+- faiss - facebook (23k) https://github.com/facebookresearch/faiss
 
 # Semantic Search
 - Meilisearch
    - website https://www.meilisearch.com/docs/learn/what_is_meilisearch/overview
-   - github (36k) https://github.com/meilisearch/meilisearch
+   - github (37k) https://github.com/meilisearch/meilisearch
 - Typesense
    - docs https://typesense.org/docs/
    - github (13k) https://github.com/typesense/typesense
 - Solr
    - features : https://solr.apache.org/features.html
-   - github (700) https://github.com/apache/solr
+   - github (770) https://github.com/apache/solr
 - Algoia https://www.algolia.com/doc/
 - Elastic Search https://www.elastic.co/subscriptions
 
