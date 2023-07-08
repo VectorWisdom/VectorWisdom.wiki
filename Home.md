@@ -13,20 +13,25 @@ Preference of semantic search over an LLM prompt is a matter of result represent
 - can support a Generative Search which pipes search results through LLM models
 
 # Large Language Models
-- Langchain https://docs.langchain.com/docs/
-- Hugging face https://huggingface.co/
-- https://openai.com/product
+- Hugging face
+   - Homepage : https://huggingface.co/
+   - List of LLMs : https://huggingface.co/LLMs
+   - LLMs Leaderboard : https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard
+- Langchain 
+   - docs : https://docs.langchain.com/docs/
+- OpenAI
+   - Product : https://openai.com/product
 
-## Langchain
-Lang chain is a framework abstracting other libraries to speed up development of LLM Apps
-
-## Hugging face
+**Hugging face**
 Machine Learning Models framework for building, training and deployment 
 
-## Offline LLMs
-- https://huggingface.co/LLMs
-- GPT4All 40 K https://github.com/nomic-ai/gpt4all
-- Alpaca (Stanford) 23 K https://github.com/tatsu-lab/stanford_alpaca
+**Langchain**
+Lang chain is a framework abstracting other libraries to speed up development of LLM Apps
+
+## Open Source LLMs
+- 
+- GPT4All (40k) https://github.com/nomic-ai/gpt4all
+- Alpaca - Stanford (23k) https://github.com/tatsu-lab/stanford_alpaca
 - Baize 2.5 k https://github.com/project-baize/baize-chatbot
 
 tool for running llm server
@@ -49,17 +54,29 @@ tool for running llm server
 
 
 # Embeddings
-- Images to vectors 
+- Word Embeddings - Wikipedia : https://en.wikipedia.org/wiki/Word_embedding
+- Massive Text Embedding Benchmark - Leaderboard : https://huggingface.co/spaces/mteb/leaderboard
+- Sentence Transformers
+   - Homepage : https://www.sbert.net/
+   - SBERT (11k) https://github.com/UKPLab/sentence-transformers
+- OpenAI
+   - Guide : https://platform.openai.com/docs/guides/embeddings
+   - API Reference : https://platform.openai.com/docs/api-reference/embeddings
+- Microsoft
+   - Text Embeddings by Weakly-Supervised Contrastive Pre-training : https://arxiv.org/pdf/2212.03533.pdf
+   - unified pre-training for language understanding and generation (13k) https://github.com/microsoft/unilm
+
+## Techniques
+   - Word Embeddings : Word2Vec, GloVe, FastText
+   - BERT
+
+## Images to vectors 
    - CNN models : VGG, ResNet, Inception
    - OpenCV : SIFT, SURF, ORB
    - FastText
    - ImageNet
    - Faiss
    - Hugging face transformers (pre-trained models) : ViT, DeiT
-
-- Text
-   - Word Embeddings : Word2Vec, GloVe, FastText
-   - BERT
 
 # Vector Databases
 - Milvus https://milvus.io/
@@ -70,7 +87,3 @@ tool for running llm server
 - Milvus 18k https://github.com/milvus-io/milvus
 - Weaviate 5k https://github.com/weaviate/weaviate
 - faiss (facebook) 21k https://github.com/facebookresearch/faiss
-
-references
-- https://dev.to/josethz00/vector-databases-5df1
-
