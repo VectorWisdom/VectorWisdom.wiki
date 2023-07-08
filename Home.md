@@ -1,4 +1,4 @@
-# Intorduction
+# Introduction
 * A Large Language Model (LLM) contains all the data within its internal parameters and does not know where the data is coming from, therefore not appropriate for search, rather for providing answers (falling from the sky).
 * A Semantic search engine has the task to connect a user query with a known reference that the user can open for further consultation.
 
