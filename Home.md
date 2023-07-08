@@ -6,22 +6,6 @@ Welcome to the VectorMind wiki!
 - Vector databases are the required underlying framework for both instant search and LLMs, they offer eased integrations e.g. with OpenAI, HuggingFace,...
 - Vector databases support a so called Generative Search which pipes search results through LLM models
 
-# Features
-It is still possible to distinguish features :
- - Common
-    - Typo tolerance
-    - Synonyms
-    - Multitenancy
- - Instant search
-    - Search as you type
-    - Highlighting
-    - Filtering, Sorting
-    - Faceting : clustering results in groups
-    - Structured Data Admin interface
- - Chat engine
-    - unified meaningful answer to a question
-    - Natural language for multi conditional search query
-    - Unstructured Data
 
 # Instant Search
 -  Meilisearch https://www.meilisearch.com/docs/learn/what_is_meilisearch/overview
