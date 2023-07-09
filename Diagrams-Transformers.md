@@ -18,3 +18,6 @@
 * paper "Automated Software Architecture Diagram Generator using Natural Language Processing"
 * https://www.researchgate.net/publication/371011658_Automated_Software_Architecture_Diagram_Generator_using_Natural_Language_Processing
 * Diagram as code : diagrams.mingrammer.com
+* Show me diagrams
+   * homepage : https://showme.redstarplugin.com/
+   * github (500) : https://github.com/bra1nDump/show-me-chatgpt-plugin
