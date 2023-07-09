@@ -13,3 +13,8 @@
     * Node2Vec
     * Graph2Vec
     * GraphSAGE
+
+## References
+* paper "Automated Software Architecture Diagram Generator using Natural Language Processing"
+* https://www.researchgate.net/publication/371011658_Automated_Software_Architecture_Diagram_Generator_using_Natural_Language_Processing
+* Diagram as code : diagrams.mingrammer.com
