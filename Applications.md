@@ -34,7 +34,9 @@ Attached file google docs exported and uploaded as .docx [Tags](https://docs.goo
 ## Astro support post sentiment
 ## number of topics per post
 The goal here is to first identify if the user has only asked one topic or if there was a divergence to a new topic. It was not easy to find a prompt that does not create a new topic per question and it is tricky to explain the defined intention of the difference between "topic" and "point"
+
 prompt
+
 ```text
 I would like to identify the number of topics discussed in a thread post, a thread post starts with one question, it could be that the user adds follow up clarification questions, that counts as the same topic, but sometimes, the users starts asking about a topic that is with small deviations or through a jump in reasoning, disconnected from the first question, that should count as a separate topic.
 
@@ -50,6 +52,9 @@ The conversation of the support thread post goes here
 ```
 
 The result is still fragmented to questions, so adding a targeted one shot example as follows
+
+added prompt
+
 ```text
 Now here an example of topics that are too many
 * Astro Build Error
@@ -62,6 +67,9 @@ Now here an example of topics that are too many
 They should be grouped in similar topics and the result should look as follows
 * Astro cloundflare adapter build error
 * Astro's Experimental Image Component Dependency
+
+added prompt
+
 ```
 Brings the response to be multi staged,
 * first a list of fragmented 5 topics
@@ -71,7 +79,8 @@ Brings the response to be multi staged,
 ## question answered and sentiment
 The goal here is first to identify if a post has reached its objective of answering the first question, and then finally to define a positive, negative or neutral
 
-prompt
+added prompt
+
 ```text
 Then at the end, if you could add as conclusion :
 * If the original question was answered or not. First in a single word "answered" or "not answered", additional brief details can follow
