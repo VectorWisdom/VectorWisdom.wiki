@@ -67,3 +67,13 @@ Brings the response to be multi staged,
 * first a list of fragmented 5 topics
 * then a consolidated list of 3 topics
 * then recognizing the one shot and add another merge in 2 topics
+
+## question answered and sentiment
+The goal here is first to identify if a post has reached its objective of answering the first question, and then finally to define a positive, negative or neutral
+
+prompt
+```text
+Then at the end, if you could add as conclusion :
+* If the original question was answered or not. First in a single word "answered" or "not answered", additional brief details can follow
+* Then independent from if the question is answered or not, mention if the user is overall got a benefit from the discussion, if it helped or if it rather generated frustration from not being able to get info. First mention only "positive", "negative" or "neutral", any addition brief explanation can follow.
+```
