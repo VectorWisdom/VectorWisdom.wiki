@@ -58,15 +58,15 @@ added prompt
 ```text
 Now here an example of topics that are too many
 * Astro Build Error
-* Deploying to Cloudflare
-* Yarn Version Requirements for Cloudflare
-* Issues with Cloudflare Adapter
-* Cloudflare's Support for Node Built-ins
-* Astro's Experimental Image Component Dependency
+* Deploying to Vercel
+* Pnpm Version Requirements for Vercel
+* Issues with Vercel Adapter
+* Vercel's Support for Node Built-ins
+* Astro's Experimental Code Component Dependency
 
 They should be grouped in similar topics and the result should look as follows
-* Astro cloundflare adapter build error
-* Astro's Experimental Image Component Dependency
+* Astro Vercel adapter build error
+* Astro's Experimental Code Component Dependency
 
 added prompt
 
