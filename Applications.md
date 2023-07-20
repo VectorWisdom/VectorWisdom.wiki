@@ -48,3 +48,22 @@ I will list the whole conversation between triple quotes, the user text is prece
 The conversation of the support thread post goes here
 """
 ```
+
+The result is still fragmented to questions, so adding a targeted one shot example as follows
+```text
+Now here an example of topics that are too many
+* Astro Build Error
+* Deploying to Cloudflare
+* Yarn Version Requirements for Cloudflare
+* Issues with Cloudflare Adapter
+* Cloudflare's Support for Node Built-ins
+* Astro's Experimental Image Component Dependency
+
+They should be grouped in similar topics and the result should look as follows
+* Astro cloundflare adapter build error
+* Astro's Experimental Image Component Dependency
+```
+Brings the response to be multi staged,
+* first a list of fragmented 5 topics
+* then a consolidated list of 3 topics
+* then recognizing the one shot and add another merge in 2 topics
