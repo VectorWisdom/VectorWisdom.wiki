@@ -1,3 +1,10 @@
+# Content
+* pre-trained data baked into the model
+* Context provided content as Text
+* Context provided content as Embeddings
+* Fine tuning
+* pre-filtering and pre-analysis of local Embeddings
+* Scale up all local and referenced data into a Data-Lake
 # Tasks
 ## Summarization
 * consolidate a long text into its main components
@@ -11,7 +18,7 @@
 * identify contradictions
 * identify relationships between text elements
 * identify references between text elements
-## Question answering about specific content
+## Question answering
 * search for relevant info
 * provide an answer to question with a reference
 
