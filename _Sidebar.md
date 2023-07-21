@@ -1,5 +1,5 @@
 # [Home](https://github.com/VectorMind/VectorMind/wiki)
-# [Features](https://github.com/VectorMind/VectorMind/wiki)
+# [Features](https://github.com/VectorMind/VectorMind/wiki/Features)
 # [Applications](https://github.com/VectorMind/VectorMind/wiki/Applications)
 * [OpenAI](https://github.com/VectorMind/VectorMind/wiki/OpenAI)
 * [Test on Astro web framework](https://github.com/VectorMind/VectorMind/wiki/Tests-on-Astro-web-framework)
