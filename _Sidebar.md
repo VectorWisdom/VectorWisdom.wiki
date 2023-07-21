@@ -1,6 +1,6 @@
 # [Home](https://github.com/VectorMind/VectorMind/wiki)
 # [Applications](https://github.com/VectorMind/VectorMind/wiki/Applications)
-* [Features](https://github.com/VectorMind/VectorMind/wiki/LLM-Vs-Instant-Search)
+* [LLM Vs Instant Search](https://github.com/VectorMind/VectorMind/wiki/LLM-Vs-Instant-Search)
 * [OpenAI](https://github.com/VectorMind/VectorMind/wiki/OpenAI)
 * [Test on Astro web framework](https://github.com/VectorMind/VectorMind/wiki/Tests-on-Astro-web-framework)
 # [Diagrams Transformers](https://github.com/VectorMind/VectorMind/wiki/Diagrams-Transformers)
