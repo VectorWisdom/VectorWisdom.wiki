@@ -1,7 +1,8 @@
-# openai test repo
-simple checks of the models and API test calls, mostly with .http requests
+# openai tests
 
-https://github.com/VectorMind/openai-test
+* https://github.com/VectorMind/openai-test : simple checks of the models and API test calls, mostly with .http requests 
+
+* https://github.com/VectorMind/openai-faiss : experimenting with openAI and FAISS for custom content question answering
 
 # openai API reference
 - https://platform.openai.com/docs/api-reference
