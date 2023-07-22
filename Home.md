@@ -4,15 +4,13 @@ This page presents the scope of 'VectorMind' organization, which focus on machin
 # Large Language Models
 A Large Language Model is a neural network that can have up to millions or billions of parameters (neurones weights) and targets natural language processing applications. It can have different architectures such as GPT (Generative pre-trained transformer) or BERT (Bidirectional Encoder Representations from Transformers)
 
-**Hugging face**
-Machine Learning Models framework for building, training and deployment 
+**Hugging face** is a community driven website that collects state of the art datasets and models but also provides a machine learning framework for building, training and deploying the hosted datasets and models.
 
 - Homepage : https://huggingface.co/
 - List of LLMs : https://huggingface.co/LLMs
 - LLMs Leaderboard : https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard
 
-**Langchain**
-Lang chain is a framework abstracting other libraries to speed up development of LLM Apps
+**Langchain** is a framework abstracting other libraries to speed up development of LLM Apps
 
 - docs : https://docs.langchain.com/docs/
 
@@ -92,7 +90,7 @@ It can be referred to as an extension of text search to include similarities and
 ## comparisions
 - https://www.meilisearch.com/docs/learn/what_is_meilisearch/comparison_to_alternatives#comparison-table 
 
-# Discussion
+# Analysis
 ## LLMs and search
 * Transformers can be used for both instant search and context input for LLMs, they offer eased integrations e.g. with ML frameworks such as OpenAI and HuggingFace.
 * LLMs can support a Generative Search which pipes search results through LLM models
