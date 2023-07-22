@@ -1,3 +1,8 @@
+# openai test repo
+simple checks of the models and API test calls, mostly with .http requests
+
+https://github.com/VectorMind/openai-test
+
 # openai API reference
 - https://platform.openai.com/docs/api-reference
 - https://openai.com/pricing
