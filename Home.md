@@ -1,5 +1,5 @@
 # Introduction
-This page presents the scope of 'VectorMind' organization. 'Vectormind' is a non profit research organization which focus on machine knowledge management. This is based primarily on Machine Learning and more specifically on Large Language Models 'LLMs', their unit elements the Embeddings and transformers that generate them, the Vector databases that stores the Embeddings and Semantic search which can reference the sources.
+This page presents the scope of 'VectorWisdom' organization. 'VectorWisdom' is a non profit research organization which focus on the way up the pyramid of data, information, knowledge and wisdom. This is achieved using machine learning and more specifically on Large Language Models 'LLMs', their unit elements the Embeddings and transformers that generate them, the Vector databases that stores the Embeddings and Semantic search which can reference the sources.
 
 # Large Language Models
 A Large Language Model is a neural network that can have up to millions or billions of parameters (neurones weights) and targets natural language processing applications. It can have different architectures such as GPT (Generative pre-trained transformer) or BERT (Bidirectional Encoder Representations from Transformers)
